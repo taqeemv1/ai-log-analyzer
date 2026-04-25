@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+duckdb
+pydantic
+httpx
+pytest
+pytest-asyncio
+pandas
